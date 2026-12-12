@@ -1,0 +1,14 @@
+name: careerpilot
+version: 0.2.0
+description: CareerPilot application tracker tools
+author: CareerPilot
+kind: standalone
+provides_tools:
+  - careerpilot_list_applications
+  - careerpilot_find_application
+  - careerpilot_create_application
+  - careerpilot_update_application
+  - careerpilot_get_application_summary
+  - careerpilot_get_upcoming_deadlines
+  - careerpilot_apply_email_proposal
+  - careerpilot_decline_email_proposal

@@ -1,0 +1,60 @@
+.env
+.careerpilot-write.lock
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+credentials/
+*service-account*.json
+*service_account*.json
+*credential*.json
+*secret*.json
+*token*.json
+token.pickle
+*.pem
+*.key
+.aws/
+*.log
+.coverage
+htmlcov/
+
+# Credential/auth generik; file source dan dokumentasi tetap ter-track
+credential*
+!credential*.py
+!credential*.md
+auth.json
+# Lock runtime worker saja; lock dependensi (poetry.lock, uv.lock, Pipfile.lock) tetap ter-track
+.careerpilot-*.lock
+# State runtime reminder (sent-log, hitungan gagal); lock dan log sudah tercakup pola di atas
+.careerpilot-reminder-*
+
+# Log pengumpul email (waktu, hitungan, kode error saja)
+.careerpilot-mail-collector.log
+.careerpilot-mail-triage.log
+.careerpilot-mail-extract.log
+.careerpilot-mail-proposals.log
+
+# Data runtime dan hasil ekspor (tidak pernah di-commit)
+*.jsonl
+state.json
+client_secret*.json
+data/
+demo/
+
+# Cache alat uji dan mutasi
+.mypy_cache/
+.ruff_cache/
+.mutmut-cache/
+mutants/
+
+# Berkas sementara editor dan OS
+.idea/
+.vscode/
+*.swp
+*~
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
